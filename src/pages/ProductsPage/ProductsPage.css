@@ -52,7 +52,7 @@
 .product-layout {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 60px;
+    gap: 64px;
     align-items: center;
 }
 
@@ -73,7 +73,7 @@
 
 .product-image img {
     width: 100%;
-    height: 400px;
+    height: 440px;
     object-fit: cover;
     transition: transform 0.6s ease;
 }
@@ -83,7 +83,7 @@
 }
 
 .product-content h2 {
-    font-size: 32px;
+    font-size: 36px;
     font-weight: 800;
     margin-bottom: 16px;
 }
@@ -98,7 +98,7 @@
 
 .product-content>p {
     color: var(--text-secondary);
-    font-size: 16px;
+    font-size: 18px;
     margin-bottom: 24px;
 }
 
@@ -106,7 +106,7 @@
     background: var(--bg-card);
     border: 1px solid var(--border);
     border-radius: var(--radius);
-    padding: 28px;
+    padding: 32px;
     position: relative;
     overflow: hidden;
 }
@@ -122,7 +122,7 @@
 }
 
 .importance-box h4 {
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 700;
     margin-bottom: 12px;
     display: flex;
@@ -141,7 +141,7 @@
 
 .importance-box li {
     color: var(--text-secondary);
-    font-size: 14px;
+    font-size: 16px;
     display: flex;
     align-items: flex-start;
     gap: 10px;
@@ -224,6 +224,30 @@
         direction: ltr;
     }
 
+    .product-image img {
+        height: 360px;
+    }
+
+    .product-content h2 {
+        font-size: 28px;
+    }
+
+    .product-content>p {
+        font-size: 17px;
+    }
+
+    .importance-box {
+        padding: 26px;
+    }
+
+    .importance-box h4 {
+        font-size: 17px;
+    }
+
+    .importance-box li {
+        font-size: 15px;
+    }
+
     .cta-banner {
         padding: 40px 24px;
     }
@@ -232,9 +256,6 @@
         font-size: 28px;
     }
 
-    .product-content h2 {
-        font-size: 24px;
-    }
 }
 
 /* 320px Responsiveness */
@@ -248,23 +269,27 @@
     }
 
     .product-content h2 {
-        font-size: 20px;
+        font-size: 22px;
     }
 
     .product-image img {
-        height: 250px;
+        height: 280px;
     }
 
     .importance-box {
-        padding: 20px;
+        padding: 22px;
     }
     
     .importance-box h4 {
-        font-size: 15px;
+        font-size: 16px;
     }
     
     .importance-box li {
-        font-size: 13px;
+        font-size: 14px;
+    }
+
+    .product-content>p {
+        font-size: 15px;
     }
 
     .cta-banner {

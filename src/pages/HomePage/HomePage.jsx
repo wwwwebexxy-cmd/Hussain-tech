@@ -74,8 +74,8 @@ const services = [
 const stats = [
     { num: 2015, suffix: '', label: 'Established' },
     { num: 9, suffix: '', label: 'Service Activities' },
-    { num: 2, suffix: '', label: 'Client Sectors' },
-    { num: 5, suffix: '', label: 'Weekdays Open' },
+    { num: 100, suffix: '+', label: 'Clients' },
+    { num: 6, suffix: '', label: 'Weekdays Open' },
 ];
 
 const features = [
