@@ -141,6 +141,16 @@
     gap: 28px;
 }
 
+.footer-bottom-logo-link {
+    display: block;
+    line-height: 0;
+}
+
+.footer-bottom .footer-logo-img {
+    height: clamp(110px, 17vw, 180px);
+    margin-bottom: 0;
+}
+
 .footer-copyright {
     text-align: center;
 }

@@ -72,6 +72,9 @@ const Footer = () => {
                 </div>
 
                 <div className="footer-bottom">
+                    <Link to="/" className="footer-bottom-logo-link" aria-label="Hussain Ahmad Technical Services home">
+                        <img src="/assets/hats-footer-logo-transparent.png" alt="Hussain Ahmad Technical Services" className="footer-logo-img footer-bottom-logo" />
+                    </Link>
                     <div className="footer-copyright">
                         <p>&copy; Hussain Ahmad Technical Services LLC (HATS). All rights reserved.</p>
                         <p className="developer-credit">
