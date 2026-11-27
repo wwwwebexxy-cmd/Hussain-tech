@@ -73,7 +73,7 @@ const Footer = () => {
 
                 <div className="footer-bottom">
                     <div className="footer-copyright">
-                        <p>&copy; {new Date().getFullYear()} Hussain Ahmad Technical Services LLC (HATS). All rights reserved.</p>
+                        <p>&copy; Hussain Ahmad Technical Services LLC (HATS). All rights reserved.</p>
                         <p className="developer-credit">
                             Established in 2015 · Al Quoz, Dubai
                         </p>
