@@ -13,9 +13,9 @@ const Footer = () => {
                 <div className="footer-top">
                     <div className="footer-brand">
                         <Link to="/" className="logo">
-                            <img src="/assets/hussain-ahmad-logo-transparent.webp" alt="Hussain Ahmad Technical Services" className="footer-logo-img" />
+                            <img src="/assets/hussain-ahmad-logo-transparent.webp" alt="Hussain Ahmad Technical Services LLC (HATS)" className="footer-logo-img" />
                         </Link>
-                        <p>Hussain Ahmad Technical Services LLC provides technical and maintenance solutions for residential and commercial clients in Dubai. Established in 2015.</p>
+                        <p>Hussain Ahmad Technical Services LLC (HATS) provides technical and maintenance solutions for residential and commercial clients in Dubai. Established in 2015.</p>
                     </div>
 
                     <div className="footer-top-grid">
@@ -73,7 +73,7 @@ const Footer = () => {
 
                 <div className="footer-bottom">
                     <div className="footer-copyright">
-                        <p>&copy; {new Date().getFullYear()} Hussain Ahmad Technical Services LLC. All rights reserved.</p>
+                        <p>&copy; {new Date().getFullYear()} Hussain Ahmad Technical Services LLC (HATS). All rights reserved.</p>
                         <p className="developer-credit">
                             Established in 2015 · Al Quoz, Dubai
                         </p>
