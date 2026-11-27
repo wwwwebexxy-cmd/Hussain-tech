@@ -62,7 +62,7 @@ const Footer = () => {
                         <div className="footer-col">
                             <h4>Contact, Location &amp; Hours</h4>
                             <ul>
-                                <li><a href="tel:+971558118429"><FaPhoneAlt size={14} /> +971 55 811 8429</a></li>
+                                <li><a href="tel:+971509711226"><FaPhoneAlt size={14} /> 00971509711226</a></li>
                                 <li><span><FaMapMarkerAlt size={14} /> Al Quoz, Dubai, UAE</span></li>
                                 <li><span><FaClock size={14} /> Weekdays: 8:30 AM – 5:00 PM</span></li>
                                 <li><span>Residential &amp; commercial projects</span></li>
@@ -87,7 +87,7 @@ const Footer = () => {
         </footer>
         <a
             className="floating-whatsapp"
-            href="https://wa.me/971558118429"
+            href="https://wa.me/971509711226"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Chat with us on WhatsApp"
