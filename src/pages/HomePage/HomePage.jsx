@@ -69,11 +69,12 @@ const services = [
     { img: '/assets/hats-painting.webp', title: 'Painting Contracting', desc: 'Painting work for residential and commercial properties.' },
     { img: '/assets/hats-plumbing.webp', title: 'Plumbing & Sanitary Installation', desc: 'Installation and repair of water supply, drainage, and bathroom and kitchen fixtures.' },
     { img: '/assets/hats-ceiling-partitions.webp', title: 'False Ceiling & Light Partitions', desc: 'False ceilings and light partitions to finish and optimize interior spaces.' },
+    { img: '/assets/hats-amc-maintenance.webp', title: 'Annual Maintenance Contract (AMC)', desc: 'Planned property inspections and preventive maintenance for essential building systems.' },
 ];
 
 const stats = [
     { num: 2015, suffix: '', label: 'Established' },
-    { num: 9, suffix: '', label: 'Service Activities' },
+    { num: 10, suffix: '', label: 'Service Activities' },
     { num: 100, suffix: '+', label: 'Clients' },
     { num: 6, suffix: '', label: 'Weekdays Open' },
 ];
@@ -116,7 +117,7 @@ const HomePage = () => {
 
     useSeo({
         title: "Hussain Ahmad Technical Services | Dubai",
-        description: "Hussain Ahmad Technical Services LLC provides air-conditioning, MEP, carpentry, tiling, painting, plumbing and fit-out services in Dubai.",
+        description: "Hussain Ahmad Technical Services LLC provides annual maintenance contracts, air-conditioning, MEP, carpentry, tiling, painting, plumbing and fit-out services in Dubai.",
         ogType: "website",
         ogImage: `${siteOrigin}/assets/hussain-ahmad-logo-transparent.png`,
         schemas: [localBusinessSchema]

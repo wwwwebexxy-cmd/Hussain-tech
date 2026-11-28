@@ -47,6 +47,7 @@ const Footer = () => {
                                     <li><Link to="/products">Painting Contracting</Link></li>
                                     <li><Link to="/products">Plumbing &amp; Sanitary Installation</Link></li>
                                     <li><Link to="/products">False Ceilings &amp; Light Partitions</Link></li>
+                                    <li><Link to="/products">Annual Maintenance Contract (AMC)</Link></li>
                                 </ul>
                             </div>
 

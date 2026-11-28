@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { FaTools, FaHammer, FaFan, FaWrench, FaMagic, FaLayerGroup, FaPaintRoller, FaTint, FaBuilding, FaChevronDown } from 'react-icons/fa';
+import { FaTools, FaHammer, FaFan, FaWrench, FaMagic, FaLayerGroup, FaPaintRoller, FaTint, FaBuilding, FaClipboardCheck, FaChevronDown } from 'react-icons/fa';
 import './ProductsPage.css';
 import { motion } from 'framer-motion';
 import useSeo from '../../hooks/useSeo';
@@ -102,6 +102,15 @@ const products = [
         heading: 'Service Includes',
         points: ['Wooden or metal light partitions', 'Office space division', 'False ceiling installation', 'Interior fit-out and space optimization'],
     },
+    {
+        img: '/assets/hats-amc-maintenance.webp',
+        title: ['Annual Maintenance ', 'Contract (AMC)'],
+        desc: 'Planned maintenance for residential and commercial properties, with the service schedule and coverage tailored to each building.',
+        icon: <FaClipboardCheck />,
+        heading: 'Service Can Include',
+        points: ['Scheduled property inspections and preventive care', 'Air-conditioning, ventilation and air filtration checks', 'Electrical and electromechanical system checks', 'Plumbing, sanitary fitting and drainage inspections', 'Maintenance findings and agreed repair recommendations'],
+        reverse: true,
+    },
 ];
 
 const textVariants = {
@@ -166,6 +175,11 @@ const ProductsPage = () => {
             },
             {
                 "@type": "Question",
+                "name": "What can an Annual Maintenance Contract include?",
+                "acceptedAnswer": { "@type": "Answer", "text": "An AMC can be tailored to the property and may include scheduled inspections and preventive care for air-conditioning, ventilation, electrical, electromechanical and plumbing systems. The visit schedule and exact coverage are agreed after reviewing the property." }
+            },
+            {
+                "@type": "Question",
                 "name": "Which materials are available for floor and wall tiling?",
                 "acceptedAnswer": { "@type": "Answer", "text": "Tiling work includes ceramic, cement and natural stone tiles." }
             },
@@ -179,7 +193,7 @@ const ProductsPage = () => {
 
     useSeo({
         title: "Hussain Ahmad Technical Services | Services in Dubai",
-        description: "Explore air-conditioning, electromechanical, carpentry, tiling, painting, plumbing and fit-out services from Hussain Ahmad Technical Services LLC in Dubai.",
+        description: "Explore annual maintenance contracts, air-conditioning, electromechanical, carpentry, tiling, painting, plumbing and fit-out services from Hussain Ahmad Technical Services LLC in Dubai.",
         ogType: "website",
         ogImage: `${siteOrigin}/assets/hussain-ahmad-logo-transparent.png`,
         schemas: [...serviceSchemas, faqSchema]
