@@ -220,7 +220,7 @@ const HomePage = () => {
                         <span className="hp-eyebrow-text">Get In Touch</span>
                         <span className="hp-eyebrow-line" />
                     </div>
-                    <h2 className="hp-section-heading reveal">Technical Services <em>in Al Quoz, Dubai</em></h2>
+                    <h2 className="hp-section-heading reveal">Hussain Ahmad Technical Services LLC (HATS) <em>in Al Quoz, Dubai</em></h2>
                     <div className="hp-contact-layout">
                         <div className="hp-contact-cards reveal">
                             {[
