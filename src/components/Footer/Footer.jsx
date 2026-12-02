@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { FaMapMarkerAlt, FaClock, FaPhoneAlt, FaWhatsapp, FaChevronDown, FaChevronUp } from 'react-icons/fa';
+import { FaMapMarkerAlt, FaClock, FaPhoneAlt, FaEnvelope, FaWhatsapp, FaChevronDown, FaChevronUp } from 'react-icons/fa';
 import './Footer.css';
 
 const Footer = () => {
@@ -64,6 +64,7 @@ const Footer = () => {
                             <h4>Contact, Location &amp; Hours</h4>
                             <ul>
                                 <li><a href="tel:+971509711226"><FaPhoneAlt size={14} /> 00971509711226</a></li>
+                                <li><a href="mailto:hussainahmadtechnicalservices@gmail.com"><FaEnvelope size={14} /> hussainahmadtechnicalservices@gmail.com</a></li>
                                 <li><span><FaMapMarkerAlt size={14} /> Al Quoz, Dubai, UAE</span></li>
                                 <li><span><FaClock size={14} /> Weekdays: 8:30 AM – 5:00 PM</span></li>
                                 <li><span>Residential &amp; commercial projects</span></li>

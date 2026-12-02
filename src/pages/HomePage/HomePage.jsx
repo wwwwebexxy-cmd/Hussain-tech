@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import {
     FaAward, FaShieldAlt,
     FaBolt, FaStar, FaMapMarkerAlt,
-    FaClock,
+    FaClock, FaEnvelope,
 } from 'react-icons/fa';
 import HeroSlider from '../../components/HeroSlider/HeroSlider';
 import MarqueeBar from '../../components/MarqueeBar/Marqueebar';
@@ -227,6 +227,10 @@ const HomePage = () => {
                                 {
                                     icon: <FaMapMarkerAlt />, title: 'Location',
                                     lines: ['Dubai','United Arab Emirates'],
+                                },
+                                {
+                                    icon: <FaEnvelope />, title: 'Email',
+                                    links: [{ href: 'mailto:hussainahmadtechnicalservices@gmail.com', label: 'hussainahmadtechnicalservices@gmail.com' }],
                                 },
                                 {
                                     icon: <FaClock />, title: 'Working Hours',
