@@ -186,7 +186,7 @@ const HomePage = () => {
                             <span className="hp-eyebrow-text">About Hussain Ahmad Technical Services</span>
                         </div>
                         <h2 className="hp-section-heading">
-                            Reliable Technical<br /><em>Services in Dubai</em><br />Since 2015
+                            Reliable Technical<br /><em>Services in Dubai, United Arab Emirates</em><br />Since 2015
                         </h2>
                         <p>
                             Established in 2015, Hussain Ahmad Technical Services LLC provides
