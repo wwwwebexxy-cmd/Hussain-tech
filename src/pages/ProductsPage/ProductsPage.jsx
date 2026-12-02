@@ -91,7 +91,7 @@ const products = [
         desc: 'Installation and repair of water pipes, bathroom and kitchen fixtures, and drainage systems.',
         icon: <FaTint />,
         heading: 'Service Includes',
-        points: ['Water pipes and supply fittings', 'Washbasins, bathtubs, lavatories and taps', 'Drainage and sewage system cleaning', 'High-pressure water jetting and flushing'],
+        points: ['Water pipes and supply fittings', 'Washbasins, bathtubs, lavatories and taps', 'Drainage and sewage system cleaning', 'High pressure water jetting'],
         reverse: true,
     },
     {
