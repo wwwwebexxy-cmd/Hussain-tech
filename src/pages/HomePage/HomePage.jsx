@@ -112,7 +112,7 @@ const HomePage = () => {
             "addressRegion": "Dubai",
             "addressCountry": "AE"
         },
-        "openingHours": "Mo-Fr 08:30-17:00"
+        "openingHours": "Mo-Fr 08:00-17:30"
     };
 
     useSeo({
@@ -234,7 +234,7 @@ const HomePage = () => {
                                 },
                                 {
                                     icon: <FaClock />, title: 'Working Hours',
-                                    lines: ['Weekdays','8:30 AM – 5:00 PM'],
+                                    lines: ['Weekdays','8:00 AM – 5:30 PM'],
                                 },
                                 {
                                     icon: <FaShieldAlt />, title: 'Project Types',

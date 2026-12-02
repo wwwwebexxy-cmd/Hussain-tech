@@ -66,7 +66,7 @@ const Footer = () => {
                                 <li><a href="tel:+971509711226"><FaPhoneAlt size={14} /> 00971509711226</a></li>
                                 <li><a href="mailto:hussainahmadtechnicalservices@gmail.com"><FaEnvelope size={14} /> hussainahmadtechnicalservices@gmail.com</a></li>
                                 <li><span><FaMapMarkerAlt size={14} /> Al Quoz, Dubai, UAE</span></li>
-                                <li><span><FaClock size={14} /> Weekdays: 8:30 AM – 5:00 PM</span></li>
+                                <li><span><FaClock size={14} /> Weekdays: 8:00 AM – 5:30 PM</span></li>
                                 <li><span>Residential &amp; commercial projects</span></li>
                             </ul>
                         </div>
@@ -85,7 +85,7 @@ const Footer = () => {
                     </div>
                     <div className="social-links footer-contact-summary" aria-label="Business details">
                         <span><FaMapMarkerAlt size={15} /> Al Quoz, Dubai</span>
-                        <span><FaClock size={15} /> Weekdays, 8:30 AM – 5:00 PM</span>
+                        <span><FaClock size={15} /> Weekdays, 8:00 AM – 5:30 PM</span>
                     </div>
                 </div>
             </div>

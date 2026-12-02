@@ -186,7 +186,7 @@ const ProductsPage = () => {
             {
                 "@type": "Question",
                 "name": "Where are you based and what are your working hours?",
-                "acceptedAnswer": { "@type": "Answer", "text": "The company is based in Al Quoz, Dubai, UAE, and operates on weekdays from 8:30 AM to 5:00 PM." }
+                "acceptedAnswer": { "@type": "Answer", "text": "The company is based in Al Quoz, Dubai, UAE, and operates on weekdays from 8:00 AM to 5:30 PM." }
             }
         ]
     };
