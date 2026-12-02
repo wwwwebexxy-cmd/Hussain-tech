@@ -100,7 +100,7 @@ const products = [
         desc: 'False ceiling installation and light partitions that help divide and finish office and interior spaces.',
         icon: <FaBuilding />,
         heading: 'Service Includes',
-        points: ['Wooden or metal light partitions', 'Office space division', 'False ceiling installation', 'Interior fit-out and space optimization'],
+        points: ['Wooden & gypsum partitions or metal light partitions', 'Office space division', 'False ceiling installation', 'Interior fit-out and space optimization'],
     },
     {
         img: '/assets/hats-amc-maintenance.webp',
