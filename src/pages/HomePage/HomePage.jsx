@@ -190,7 +190,7 @@ const HomePage = () => {
                         </h2>
                         <p>
                             Established in 2015, Hussain Ahmad Technical Services LLC provides
-                            technical and maintenance solutions from Al Quoz, Dubai, for residential
+                            technical and maintenance solutions in Dubai, United Arab Emirates, for residential
                             and commercial clients.
                         </p>
                         <p>
@@ -220,13 +220,13 @@ const HomePage = () => {
                         <span className="hp-eyebrow-text">Get In Touch</span>
                         <span className="hp-eyebrow-line" />
                     </div>
-                    <h2 className="hp-section-heading reveal">Hussain Ahmad Technical Services LLC (HATS) <em>in Al Quoz, Dubai</em></h2>
+                    <h2 className="hp-section-heading reveal">Hussain Ahmad Technical Services LLC (HATS) <em>in Dubai, United Arab Emirates</em></h2>
                     <div className="hp-contact-layout">
                         <div className="hp-contact-cards reveal">
                             {[
                                 {
                                     icon: <FaMapMarkerAlt />, title: 'Location',
-                                    lines: ['Al Quoz, Dubai','United Arab Emirates'],
+                                    lines: ['Dubai','United Arab Emirates'],
                                 },
                                 {
                                     icon: <FaClock />, title: 'Working Hours',
@@ -253,10 +253,10 @@ const HomePage = () => {
                         </div>
                         <div className="hp-map reveal">
                             <iframe
-                                src="https://maps.google.com/maps?q=Al%20Quoz%2C%20Dubai&output=embed"
+                                src="https://maps.google.com/maps?q=Dubai%2C%20United%20Arab%20Emirates&output=embed"
                                 allowFullScreen="" loading="lazy"
                                 referrerPolicy="no-referrer-when-downgrade"
-                                title="Al Quoz, Dubai location map"
+                                title="Dubai, United Arab Emirates location map"
                             />
                         </div>
                     </div>
