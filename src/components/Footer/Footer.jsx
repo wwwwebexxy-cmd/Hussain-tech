@@ -65,7 +65,8 @@ const Footer = () => {
                             <ul>
                                 <li><a href="tel:+971509711226"><FaPhoneAlt size={14} /> 00971509711226</a></li>
                                 <li><a href="mailto:hussainahmadtechnicalservices@gmail.com"><FaEnvelope size={14} /> hussainahmadtechnicalservices@gmail.com</a></li>
-                                <li><span><FaMapMarkerAlt size={14} /> Al Quoz, Dubai, UAE</span></li>
+                                <li><a href="https://share.google/EpMu3nl8CCrkQkOtw">https://share.google/EpMu3nl8CCrkQkOtw</a></li>
+                                <li><span><FaMapMarkerAlt size={14} /> Dubai, United Arab Emirates</span></li>
                                 <li><span><FaClock size={14} /> Weekdays: 8:00 AM – 5:30 PM</span></li>
                                 <li><span>Residential &amp; commercial projects</span></li>
                             </ul>
@@ -80,11 +81,11 @@ const Footer = () => {
                     <div className="footer-copyright">
                         <p>&copy; Hussain Ahmad Technical Services LLC (HATS). All rights reserved.</p>
                         <p className="developer-credit">
-                            Established in 2015 · Al Quoz, Dubai
+                            Established in 2015 · Dubai, United Arab Emirates
                         </p>
                     </div>
                     <div className="social-links footer-contact-summary" aria-label="Business details">
-                        <span><FaMapMarkerAlt size={15} /> Al Quoz, Dubai</span>
+                        <span><FaMapMarkerAlt size={15} /> Dubai, United Arab Emirates</span>
                         <span><FaClock size={15} /> Weekdays, 8:00 AM – 5:30 PM</span>
                     </div>
                 </div>
