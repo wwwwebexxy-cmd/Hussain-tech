@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { FaMapMarkerAlt, FaClock, FaPhoneAlt, FaEnvelope, FaWhatsapp, FaChevronDown, FaChevronUp } from 'react-icons/fa';
+import { FaMapMarkerAlt, FaClock, FaPhoneAlt, FaEnvelope, FaWhatsapp, FaInstagram, FaChevronDown, FaChevronUp } from 'react-icons/fa';
 import './Footer.css';
 
 const Footer = () => {
@@ -88,6 +88,16 @@ const Footer = () => {
                         <span><FaMapMarkerAlt size={15} /> Dubai, United Arab Emirates</span>
                         <span><FaClock size={15} /> Weekdays, 8:00 AM – 5:30 PM</span>
                     </div>
+                    <a
+                        className="social-link"
+                        href="https://www.instagram.com/hussainahmadtechnicalservices?knvt=MzgzNXd4YjJpNGky"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Visit Hussain Ahmad Technical Services on Instagram"
+                        title="Instagram"
+                    >
+                        <FaInstagram aria-hidden="true" focusable="false" />
+                    </a>
                 </div>
             </div>
         </footer>
