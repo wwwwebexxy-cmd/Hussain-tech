@@ -101,16 +101,28 @@ const Footer = () => {
                 </div>
             </div>
         </footer>
-        <a
-            className="floating-whatsapp"
-            href="https://wa.me/971509711226"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Chat with us on WhatsApp"
-            title="Chat with us on WhatsApp"
-        >
-            <FaWhatsapp aria-hidden="true" focusable="false" />
-        </a>
+        <div className="floating-socials" role="group" aria-label="Contact us on social media">
+            <a
+                className="floating-social-link floating-instagram"
+                href="https://www.instagram.com/hussainahmadtechnicalservices?knvt=MzgzNXd4YjJpNGky"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Hussain Ahmad Technical Services on Instagram"
+                title="Instagram"
+            >
+                <FaInstagram aria-hidden="true" focusable="false" />
+            </a>
+            <a
+                className="floating-social-link floating-whatsapp"
+                href="https://wa.me/971509711226"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chat with us on WhatsApp"
+                title="Chat with us on WhatsApp"
+            >
+                <FaWhatsapp aria-hidden="true" focusable="false" />
+            </a>
+        </div>
         </>
     );
 };
